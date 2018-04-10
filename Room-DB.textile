@@ -1,4 +1,0 @@
-**Adding gradle dependencies**
-
-compile "android.arch.persistence.room:runtime:$roomVersion"
-kapt "android.arch.persistence.room:compiler:$roomVersion"
